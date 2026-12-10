@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { asset } from "../lib/asset";
 import Link from "next/link";
 
 interface ExperienceCard {
@@ -50,7 +51,7 @@ export default function Experience(): React.JSX.Element {
             >
               <div className="mb-4 ">
                 <Image
-                  src={card.icon}
+                  src={asset(card.icon)}
                   alt={card.title}
                   width={160}
                   height={160}
@@ -65,7 +66,7 @@ export default function Experience(): React.JSX.Element {
                 {card.description}
               </p>
               <Link
-                href="https://ibiimemon.com/lab"
+                href="https://ibii.dev/#lab"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-purple-400 hover:text-purple-300 font-medium text-sm transition-colors inline-block"

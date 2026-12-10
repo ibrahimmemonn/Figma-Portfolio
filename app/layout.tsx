@@ -12,34 +12,40 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
-  title: "Ibrahim Memon - Software Engineer & UI/UX Designer",
-  description: "A self-taught UI/UX designer and Software Engineer at WebHR. Creating meaningful and delightful digital products that balance user needs and business goals. 3+ years of industry experience.",
+  metadataBase: new URL("https://ibii.dev"),
+  alternates: { canonical: "/figma-portfolio" },
+  // Framed as the template's live demo, not a second "Ibrahim Memon"
+  // portfolio, so it doesn't compete with ibii.dev's home page for the name.
+  title: "Figma Portfolio: Next.js portfolio template by Ibrahim Memon",
+  description:
+    "Live demo of Figma Portfolio, an open-source portfolio template for developers and designers. Designed in Figma and built with Next.js, TypeScript and Tailwind CSS by Ibrahim Memon.",
   keywords: [
+    "portfolio template",
+    "Next.js portfolio template",
+    "developer portfolio template",
+    "designer portfolio template",
+    "Figma portfolio",
+    "Tailwind CSS portfolio",
+    "open source portfolio",
     "Ibrahim Memon",
-    "Software Engineer",
-    "UI/UX Designer",
-    "Frontend Developer",
-    "React Developer",
-    "Next.js Developer",
-    "Web Designer",
-    "WebHR Engineer",
-    "Portfolio",
   ],
-  authors: [{ name: "Ibrahim Memon" }],
+  authors: [{ name: "Ibrahim Memon", url: "https://ibii.dev" }],
   creator: "Ibrahim Memon",
   publisher: "Ibrahim Memon",
   openGraph: {
     type: "website",
     locale: "en_US",
-    url: "https://ibiimemon.com",
-    title: "Ibrahim Memon - Software Engineer & UI/UX Designer",
-    description: "A self-taught UI/UX designer and Software Engineer at WebHR. Creating meaningful and delightful digital products.",
-    siteName: "Ibrahim Memon Portfolio",
+    url: "/figma-portfolio",
+    title: "Figma Portfolio: Next.js portfolio template",
+    description:
+      "Live demo of an open-source portfolio template for developers and designers, built with Next.js and Tailwind CSS.",
+    siteName: "ibii.dev",
   },
   twitter: {
     card: "summary_large_image",
-    title: "Ibrahim Memon - Software Engineer & UI/UX Designer",
-    description: "A self-taught UI/UX designer and Software Engineer at WebHR.",
+    title: "Figma Portfolio: Next.js portfolio template",
+    description:
+      "Live demo of an open-source portfolio template for developers and designers, built with Next.js and Tailwind CSS.",
   },
   robots: {
     index: true,
@@ -67,9 +73,6 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <head>
-        <link rel="canonical" href="https://ibiimemon.com" />
-      </head>
       <body
         className={`${poppins.variable} font-sans antialiased`}
       >

@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Image from "next/image";
+import { asset } from "../lib/asset";
 
 export default function Footer(): React.JSX.Element {
   return (
@@ -32,7 +33,7 @@ export default function Footer(): React.JSX.Element {
             aria-label="Instagram"
           >
             <Image
-              src="/assets/insta.webp"
+              src={asset("/assets/insta.webp")}
               alt="Instagram"
               width={20}
               height={20}
@@ -74,6 +75,21 @@ export default function Footer(): React.JSX.Element {
         <div className="text-center mt-12 pt-8 border-t border-white/10">
           <p className="text-white/60 text-sm">
             © {new Date().getFullYear()} Ibrahim Memon. All rights reserved.
+          </p>
+          <p className="text-white/60 text-sm mt-2">
+            This is a live demo of my Figma Portfolio template.{" "}
+            <a href="https://ibii.dev" className="text-purple-400 hover:text-purple-300 transition-colors">
+              See my main site at ibii.dev
+            </a>
+            {" · "}
+            <a
+              href="https://github.com/ibrahimmemonn/Figma-Portfolio"
+              target="_blank"
+              rel="noopener noreferrer"
+              className="text-purple-400 hover:text-purple-300 transition-colors"
+            >
+              Source on GitHub
+            </a>
           </p>
         </div>
       </div>
